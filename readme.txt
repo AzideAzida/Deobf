@@ -2,7 +2,7 @@ Deobf is a C# tool that deobfuscates decompiled code for 1.12.2 minecraft mods. 
 
 Deobf is licensed under the MIT license.
 
-Usage as a net10.0 executable: The console will print "Please input the directory". After which you should input the directory to be decompiled.
+Usage as a net10.0 executable: The console will print "Please input the directory". After which you should input the directory to be deobfuscated.
 
 Usage as a netstandard2.1 library:
     Deobf contains 2 public classes, both of them static. Deobf.Deobfuscator and Deobf.Values.
